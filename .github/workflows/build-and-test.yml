@@ -33,7 +33,7 @@ jobs:
 
 
       - name: Update SDK to latest
-        run: bazel fetch --repo=@ai_intrinsic_sdks --force
+        run: bazel fetch --repo=@ai_intrinsic_sdk --force
 
 
       - name: Build And Test
